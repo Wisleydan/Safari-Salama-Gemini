@@ -1,0 +1,8 @@
+{
+  "name": "Safari Salama",
+  "description": "A smart matatu route optimization and safety app featuring live tracking, emergency alerts, and AI-powered route assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
